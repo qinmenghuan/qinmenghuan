@@ -1,106 +1,143 @@
-# Hi there 👋 I'm Menghuan Qin
+# Hi there, I'm Menghuan Qin 👋
 
-🚀 Full-Stack Engineer (Web3 / JavaScript)  
-💡 13+ years of experience | 2+ years in Web3 & DeFi  
-🌍 Open to remote opportunities  
+AI-Native Full-Stack Engineer | Web2 / Web3 / JavaScript
 
----
-
-## 🧑‍💻 About Me
-
-I’m a full-stack engineer with a strong focus on Web3 and DeFi.
-
-Over the past few years, I’ve been building decentralized applications end-to-end — from frontend interfaces to backend services and on-chain interactions. I enjoy taking ownership of core features and driving them from idea to production.
-
-- 🔗 Built core modules for DeFi lending & staking platforms  
-- ⚙️ Strong in end-to-end architecture (Frontend + Backend + Blockchain)  
-- 🧠 Leveraging AI tools (Copilot, Codex) to boost development efficiency  
+14+ years of software development experience  
+10+ years in frontend development  
+4+ years in full-stack development  
+Open to remote opportunities
 
 ---
 
-## 🛠 Tech Stack
+## 👨‍💻 About Me
 
-### Web3
-`ethers.js` `viem` `wagmi` `RainbowKit` `Solidity` `Hardhat`
+I am a full-stack engineer with strong experience in frontend engineering, enterprise systems, Web3 applications, and AI-assisted development.
+
+Over the past 14+ years, I have worked on SaaS platforms, finance systems, enterprise web applications, hybrid apps, and full-stack products. I enjoy building real products from idea to production, including frontend UI, backend APIs, system architecture, deployment, and long-term maintenance.
+
+Recently, I have been focusing more on AI-native development. I use tools like Codex, GitHub Copilot, ChatGPT, and other AI coding tools to improve product delivery speed, code quality, and development workflow.
+
+- Strong in JavaScript / TypeScript full-stack development
+- Experienced with React, Next.js, Vue, NestJS, and Monorepo architecture
+- Familiar with Web3 frontend, wallet connection, smart contract interaction, and DeFi product flows
+- Experienced in SaaS, finance, retail, and enterprise software systems
+- Able to lead frontend teams and drive projects from planning to delivery
+- Comfortable working in English for daily communication and technical discussions
+
+---
+
+## 🧰 Tech Stack
+
+### AI Development
+
+`Codex` `GitHub Copilot` `ChatGPT` `AI Coding` `AI Product Development`
 
 ### Frontend
-`React` `Next.js` `TypeScript` `TailwindCSS` `React Query` `Zustand`
+
+`React` `Next.js` `Vue2` `Vue3` `TypeScript` `JavaScript` `Vite` `Webpack` `Tailwind CSS` `HTML5` `CSS3`
 
 ### Backend
-`NestJS` `Node.js` `PostgreSQL` `Redis` `Docker`
 
-### Tools
-`Git` `Vite` `Webpack` `Sentry` `Firebase`
+`Node.js` `NestJS` `REST API` `PostgreSQL` `Redis` `SQL Server`
 
----
+### Web3
 
-## 🚀 Featured Projects
+`ethers.js` `viem` `wagmi` `RainbowKit` `MetaMask` `Solidity` `Hardhat` `Foundry`
 
-### 🏦 DeFi Lending Platform
-A decentralized lending protocol where users can supply assets and borrow against collateral.
+### Engineering
 
-**What I built:**
-- Implemented core flows: **Supply / Borrow / Repay / Withdraw**
-- Built full on-chain interaction lifecycle (approval → tx → confirmation → state sync)
-- Designed reusable Web3 hooks for better scalability
-- Optimized performance with multicall (⬆️ 30–40%)
+`Monorepo` `pnpm workspace` `ESLint` `Prettier` `Husky` `lint-staged` `TypeScript typecheck`
 
-**Tech Stack:**
-Next.js · wagmi · viem · ethers.js · Solidity · Hardhat · NestJS · PostgreSQL  
+### DevOps & Tools
+
+`Git` `GitHub Actions` `Docker` `Linux` `Vercel` `Cloudflare` `DigitalOcean` `Sentry`
 
 ---
 
-### 🔒 DeFi Staking Platform
-A staking protocol that allows users to earn yield by locking tokens.
+## 💼 Experience
 
-**What I built:**
-- Developed staking flows: **Approve / Stake / Unstake**
-- Built backend services to sync on-chain data (APY, rewards, balances)
-- Reduced transaction completion time by **15%**
-- Improved rendering performance by **35%**
+### AI Full-Stack Engineer / Product Builder
 
-**Tech Stack:**
-Next.js · ethers.js · wagmi · Solidity · NestJS · PostgreSQL  
+I build full-stack AI products from product idea to online deployment.
+
+- Design product features, user flows, and system architecture
+- Build frontend applications with React, Next.js, Vue, and TypeScript
+- Build backend APIs with Node.js, NestJS, and databases
+- Use Monorepo architecture to manage web, admin, API, and shared packages
+- Set up engineering standards such as lint, format, typecheck, and build
+- Deploy applications to Vercel, Cloudflare, DigitalOcean, and Linux servers
+- Use AI coding tools to speed up development and improve code quality
+
+### Senior Frontend Engineer
+
+I have many years of experience building enterprise frontend systems and SaaS platforms.
+
+- Built and maintained large-scale SaaS and enterprise web platforms
+- Worked on order management, inventory management, store operations, and admin systems
+- Designed frontend technical solutions for complex business requirements
+- Improved frontend performance, stability, and user experience
+- Used Sentry for error tracking, performance analysis, and production issue fixing
+- Worked closely with product managers, backend engineers, designers, and QA teams
+
+### Frontend Technical Lead
+
+I have experience leading frontend teams and improving engineering workflow.
+
+- Managed and coached frontend teams of up to 10+ engineers
+- Led frontend architecture design and technical decision-making
+- Built React and Vue frontend frameworks and reusable component systems
+- Organized code reviews, technical sharing, and frontend standards
+- Improved team development efficiency and project delivery quality
+- Supported PC Web, mobile H5, Hybrid App, WeChat, and admin platforms
+
+### .NET Full-Stack Engineer
+
+Earlier in my career, I worked as a .NET full-stack engineer.
+
+- Built enterprise web systems with ASP.NET MVC, C#, and SQL Server
+- Developed backend business modules and database logic
+- Worked on iOS-related H5 pages and mobile web applications
+- Participated in requirement analysis, development, testing, and deployment
 
 ---
 
-### 🛢 SaaS Platform for Oil & Retail (Fortune 500)
-Enterprise platform supporting online/offline services across multiple terminals.
+## 🌱 What I Care About
 
-**What I built:**
-- Led a team of 6 engineers to deliver multi-platform apps (C端 / B端 / PC)
-- Achieved **84.5% TypeScript coverage**
-- Built internal i18n automation tool for global teams
-- Improved build and iteration speed via component system
-
-**Tech Stack:**
-Vue3 · Vite · TypeScript · i18n · Sentry · Firebase  
+- Building useful products, not just writing code
+- Clean, simple, and maintainable architecture
+- Fast delivery with good engineering quality
+- AI-assisted development and better developer workflow
+- Frontend performance and system stability
+- Web3 products, DeFi protocols, and on-chain user experience
+- Long-term learning and continuous improvement
 
 ---
 
-## 📈 What I Care About
+## 🎯 Currently Looking For
 
-- Building **scalable and maintainable systems**
-- Writing **clean, reusable code**
-- Improving **performance and user experience**
-- Understanding **DeFi protocols and on-chain mechanics**
-- Delivering **real impact, not just features**
+I am open to remote opportunities in:
 
----
+- AI Full-Stack Engineer
+- Full-Stack JavaScript Engineer
+- Senior Frontend Engineer
+- Web3 Frontend Engineer
+- Web3 Full-Stack Engineer
+- DeFi / SaaS / AI product teams
 
-## 🌍 Currently Looking For
+I am especially interested in roles where I can combine:
 
-- Remote Web3 Full-Stack Engineer roles  
-- DeFi / Protocol / Infrastructure teams  
-- High-impact, fast-moving environments  
+`Frontend Engineering` + `Full-Stack Development` + `AI Coding` + `Web3`
 
 ---
 
 ## 📫 Contact Me
 
-- Email: qinmenghuanyan@gmail.com  
-- GitHub: https://github.com/qinmenghuan  
+- Email: qinmenghuanyan@gmail.com
+- GitHub: https://github.com/qinmenghuan
+- Website: https://www.chinesetalkai.com
 
 ---
 
-⭐️ *Stay foolish, stay hungry — especially in Web3.*
+## ✨ Motto
+
+Build fast. Learn deeply. Keep shipping.
